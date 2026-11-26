@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelX | Discover India</title>
+    <meta name="description" content="Discover beautiful destinations across India with TravelX.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">Travel<span>X.</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#booking">Book Now</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" aria-label="Switch theme">🌙</button>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</span>
+            <h1>Collect moments.<br><span>Discover India.</span></h1>
+            <p>From peaceful mountains to beautiful beaches, find the places that make you feel alive.</p>
+            <a href="#destinations" class="main-button">Explore Destinations</a>
+        </div>
+        <div class="hero-bottom">30 PLACES · ONE INCREDIBLE COUNTRY</div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro section">
+        <span class="eyebrow">WELCOME TO TRAVELX</span>
+        <h2>India has a story.<br>Let's find yours.</h2>
+        <p>Explore different cultures, unforgettable landscapes, historic places and peaceful escapes. Your next adventure is waiting.</p>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="section destinations-section" id="destinations">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">EXPLORE INDIA</span>
+                <h2>Places worth discovering</h2>
+            </div>
+            <p>Choose a destination and start planning your journey.</p>
+        </div>
+
+        <div class="destination-container">
+
+            <article class="destination-card" data-destination="Agra" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523" alt="Taj Mahal in Agra">
+                <div class="destination-info"><span>UTTAR PRADESH</span><h3>Agra</h3><p>Discover the timeless beauty of the Taj Mahal.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Goa" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2" alt="Goa beach">
+                <div class="destination-info"><span>GOA</span><h3>Goa</h3><p>Beautiful beaches and laid-back coastal life.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Manali" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23" alt="Manali mountains">
+                <div class="destination-info"><span>HIMACHAL PRADESH</span><h3>Manali</h3><p>Mountain views, snow and adventure.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Jaipur" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1603262110263-fb0112e7cc33" alt="Jaipur architecture">
+                <div class="destination-info"><span>RAJASTHAN</span><h3>Jaipur</h3><p>Royal palaces and colourful streets.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Udaipur" tabindex="0" role="button">
+                <img src="https://www.excursion2india.com/files/City-Palace-Udaipur.jpg" alt="Udaipur City Palace" data-fallback="https://holytreetravel.com/blog/IMAGE/udaipur.jpg">
+                <div class="destination-info"><span>RAJASTHAN</span><h3>Udaipur</h3><p>Romantic lakes and magnificent palaces.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Jaisalmer" tabindex="0" role="button">
+                <img src="https://dcvrfpttsu6tk.cloudfront.net/images/blog/images/2025-07-08-16-42-21-686cfd15ac517-11-%285%29.jpg" alt="Jaisalmer Golden Fort" data-fallback="https://res.cloudinary.com/jerrick/image/upload/v1726039744/66e146bfec5be9001cd43fea.jpg">
+                <div class="destination-info"><span>RAJASTHAN</span><h3>Jaisalmer</h3><p>Golden desert, forts and desert sunsets.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Kerala" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944" alt="Kerala backwaters">
+                <div class="destination-info"><span>KERALA</span><h3>Kerala</h3><p>Green landscapes and peaceful backwaters.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Kashmir" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d" alt="Kashmir valley">
+                <div class="destination-info"><span>JAMMU AND KASHMIR</span><h3>Kashmir</h3><p>A paradise of valleys and mountains.</p></div>
+            </article>
+
+            <!-- UPDATED SHIMLA PHOTO -->
+            <article class="destination-card" data-destination="Shimla" tabindex="0" role="button">
+                <img src="https://media.assettype.com/outlooktraveller%2Fimport%2Fpublic%2Fuploads%2Ffilemanager%2Fimages%2Fshimla.jpg?auto=format%2Ccompress&w=640" alt="Christ Church on Shimla Mall Road">
+                <div class="destination-info"><span>HIMACHAL PRADESH</span><h3>Shimla</h3><p>Explore Mall Road and beautiful mountain scenery.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Darjeeling" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa" alt="Darjeeling tea gardens">
+                <div class="destination-info"><span>WEST BENGAL</span><h3>Darjeeling</h3><p>Tea gardens and Himalayan views.</p></div>
+            </article>
+
+            <!-- UPDATED RISHIKESH PHOTO -->
+            <article class="destination-card" data-destination="Rishikesh" tabindex="0" role="button">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Hindu_pilgrimage_site_Rishikesh_Ram_Jhula_bridge_2015.jpg" alt="Ram Jhula bridge over the Ganga in Rishikesh">
+                <div class="destination-info"><span>UTTARAKHAND</span><h3>Rishikesh</h3><p>Discover Ram Jhula, the Ganga and peaceful river views.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Varanasi" tabindex="0" role="button">
+                <img src="https://cdn.audleytravel.com/-/-/79/219103000089254113203032162140070175045177024219.jpg" alt="Varanasi ghats" data-fallback="https://images.slurrp.com/prod/articles/5rfl7khki0r.webp">
+                <div class="destination-info"><span>UTTAR PRADESH</span><h3>Varanasi</h3><p>Ancient ghats and the Ganga river.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Mumbai" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f" alt="Mumbai city">
+                <div class="destination-info"><span>MAHARASHTRA</span><h3>Mumbai</h3><p>Experience the energy of the city.</p></div>
+            </article>
+
+            <!-- UPDATED HYDERABAD PHOTO -->
+            <article class="destination-card" data-destination="Hyderabad" tabindex="0" role="button">
+                <img src="https://i0.wp.com/indiacurrents.com/wp-content/uploads/2021/08/1599px-The_Charminar_on_a_cloudy_day.jpeg?fit=785%2C515&ssl=1" alt="Charminar in Hyderabad">
+                <div class="destination-info"><span>TELANGANA</span><h3>Hyderabad</h3><p>Explore Charminar, historic streets and famous food.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Andaman" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57" alt="Andaman beach">
+                <div class="destination-info"><span>ANDAMAN AND NICOBAR</span><h3>Andaman</h3><p>Clear waters and tropical beaches.</p></div>
+            </article>
+
+            <!-- UPDATED HAMPI PHOTO -->
+            <article class="destination-card" data-destination="Hampi" tabindex="0" role="button">
+                <img src="https://farm2.staticflickr.com/1881/43895646774_eec14dcfb3_b.jpg" alt="Virupaksha Temple in Hampi">
+                <div class="destination-info"><span>KARNATAKA</span><h3>Hampi</h3><p>Explore ancient temples and historic stone ruins.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Ooty" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e" alt="Ooty hills">
+                <div class="destination-info"><span>TAMIL NADU</span><h3>Ooty</h3><p>Peaceful hills and tea gardens.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Coorg" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969" alt="Coorg forest">
+                <div class="destination-info"><span>KARNATAKA</span><h3>Coorg</h3><p>Coffee plantations and green landscapes.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Pondicherry" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220" alt="Pondicherry">
+                <div class="destination-info"><span>PUDUCHERRY</span><h3>Pondicherry</h3><p>Colourful streets and coastal beauty.</p></div>
+            </article>
+
+            <!-- UPDATED MUNNAR PHOTO -->
+            <article class="destination-card" data-destination="Munnar" tabindex="0" role="button">
+                <img src="https://loveincorporated.blob.core.windows.net/contentimages/gallery/2e6c9184-60a1-4c1d-812e-dd2d1e65418b-munnar-kerala.jpg" alt="Munnar tea plantations">
+                <div class="destination-info"><span>KERALA</span><h3>Munnar</h3><p>Discover green tea plantations and misty hills.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Lakshadweep" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57" alt="Lakshadweep beach">
+                <div class="destination-info"><span>LAKSHADWEEP</span><h3>Lakshadweep</h3><p>Turquoise waters and tropical beaches.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Leh-Ladakh" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Ladakh mountains">
+                <div class="destination-info"><span>LADAKH</span><h3>Leh-Ladakh</h3><p>High mountain passes and stunning valleys.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Spiti Valley" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b" alt="Spiti Valley mountains">
+                <div class="destination-info"><span>HIMACHAL PRADESH</span><h3>Spiti Valley</h3><p>Discover dramatic mountain landscapes.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Amritsar" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073" alt="Amritsar">
+                <div class="destination-info"><span>PUNJAB</span><h3>Amritsar</h3><p>Golden Temple and Punjabi culture.</p></div>
+            </article>
+
+            <!-- UPDATED RANN OF KUTCH PHOTO -->
+            <article class="destination-card" data-destination="Rann of Kutch" tabindex="0" role="button">
+                <img src="https://static2.tripoto.com/media/filter/tst/img/285673/TripDocument/1464416393_great_rann_of_kutch_t1_1280x800.jpg" alt="White salt desert at the Great Rann of Kutch">
+                <div class="destination-info"><span>GUJARAT</span><h3>Rann of Kutch</h3><p>Experience the endless white salt desert.</p></div>
+            </article>
+
+            <!-- UPDATED RAMESWARAM PHOTO -->
+            <article class="destination-card" data-destination="Rameswaram" tabindex="0" role="button">
+                <img src="https://media1.thrillophilia.com/filestore/hq8x2iy0z6sld6l8i8xlw8oc4uyl_shutterstock_1360340000.jpg" alt="Rameswaram temple and coastal boats">
+                <div class="destination-info"><span>TAMIL NADU</span><h3>Rameswaram</h3><p>Discover sacred temples and beautiful coastal views.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Mahabalipuram" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944" alt="Mahabalipuram">
+                <div class="destination-info"><span>TAMIL NADU</span><h3>Mahabalipuram</h3><p>Ancient stone architecture by the sea.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Mussoorie" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Mussoorie">
+                <div class="destination-info"><span>UTTARAKHAND</span><h3>Mussoorie</h3><p>Misty mountains and scenic viewpoints.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Nainital" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Nainital lake">
+                <div class="destination-info"><span>UTTARAKHAND</span><h3>Nainital</h3><p>Peaceful lakes and mountain scenery.</p></div>
+            </article>
+
+            <article class="destination-card" data-destination="Meghalaya" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b" alt="Meghalaya forest">
+                <div class="destination-info"><span>MEGHALAYA</span><h3>Meghalaya</h3><p>Waterfalls, forests and living root bridges.</p></div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="packages-section section" id="packages">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">TRAVEL YOUR WAY</span>
+                <h2>Choose your experience</h2>
+            </div>
+            <p>Simple packages to help you start planning.</p>
+        </div>
+
+        <div class="package-container">
+
+            <article class="package-card">
+                <span class="package-label">SHORT GETAWAY</span>
+                <h3>Weekend Escape</h3>
+                <p class="package-description">A refreshing break from your everyday routine.</p>
+                <div class="price">₹4,999 <small>/ person</small></div>
+                <ul>
+                    <li>2 days / 1 night</li>
+                    <li>Accommodation plan</li>
+                    <li>Local sightseeing plan</li>
+                </ul>
+                <button class="package-select" data-package="Weekend Escape" data-price="4999">Choose Package</button>
+            </article>
+
+            <article class="package-card featured-package">
+                <span class="package-label">POPULAR CHOICE</span>
+                <h3>Adventure Trip</h3>
+                <p class="package-description">Explore more and make unforgettable memories.</p>
+                <div class="price">₹9,999 <small>/ person</small></div>
+                <ul>
+                    <li>4 days / 3 nights</li>
+                    <li>Accommodation plan</li>
+                    <li>Adventure activities plan</li>
+                </ul>
+                <button class="package-select" data-package="Adventure Trip" data-price="9999">Choose Package</button>
+            </article>
+
+            <article class="package-card">
+                <span class="package-label">PREMIUM EXPERIENCE</span>
+                <h3>Luxury Holiday</h3>
+                <p class="package-description">A comfortable holiday with a little extra luxury.</p>
+                <div class="price">₹19,999 <small>/ person</small></div>
+                <ul>
+                    <li>5 days / 4 nights</li>
+                    <li>Premium accommodation plan</li>
+                    <li>Personalised sightseeing plan</li>
+                </ul>
+                <button class="package-select" data-package="Luxury Holiday" data-price="19999">Choose Package</button>
+            </article>
+
+        </div>
+
+        <p class="disclaimer">Package prices are sample estimates for this website demonstration, not confirmed travel quotes.</p>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking-section section" id="booking">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">LET'S PLAN SOMETHING SPECIAL</span>
+                <h2>Book your journey</h2>
+            </div>
+            <p>Choose your destination, select a package and tell us about your trip.</p>
+        </div>
+
+        <div class="booking-layout">
+
+            <div class="booking-intro">
+                <span class="eyebrow">YOUR ADVENTURE BEGINS</span>
+                <h3>Some journeys stay with you forever.</h3>
+                <p>Fill in your travel details to save your booking request.</p>
+                <div class="booking-note">✦ Choose from 30 destinations</div>
+                <div class="booking-note">✦ Select a package that suits you</div>
+                <div class="booking-note">✦ Review your estimated total</div>
+            </div>
+
+            <form id="bookingForm">
+                <h3>Your travel details</h3>
+
+                <div class="form-group">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="destination">Destination</label>
+                    <select id="destination" required>
+                        <option value="">Select destination</option>
+                        <option>Agra</option>
+                        <option>Goa</option>
+                        <option>Manali</option>
+                        <option>Jaipur</option>
+                        <option>Udaipur</option>
+                        <option>Jaisalmer</option>
+                        <option>Kerala</option>
+                        <option>Kashmir</option>
+                        <option>Shimla</option>
+                        <option>Darjeeling</option>
+                        <option>Rishikesh</option>
+                        <option>Varanasi</option>
+                        <option>Mumbai</option>
+                        <option>Hyderabad</option>
+                        <option>Andaman</option>
+                        <option>Hampi</option>
+                        <option>Ooty</option>
+                        <option>Coorg</option>
+                        <option>Pondicherry</option>
+                        <option>Munnar</option>
+                        <option>Lakshadweep</option>
+                        <option>Leh-Ladakh</option>
+                        <option>Spiti Valley</option>
+                        <option>Amritsar</option>
+                        <option>Rann of Kutch</option>
+                        <option>Rameswaram</option>
+                        <option>Mahabalipuram</option>
+                        <option>Mussoorie</option>
+                        <option>Nainital</option>
+                        <option>Meghalaya</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="travelDate">Travel date</label>
+                    <input type="date" id="travelDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="travelers">Number of travellers</label>
+                    <input type="number" id="travelers" min="1" max="20" value="1" required>
+                </div>
+
+                <input type="hidden" id="packageName">
+
+                <div class="selected-package" id="selectedPackage">
+                    Please select a travel package first.
+                </div>
+
+                <div class="total-box">
+                    <span>Estimated total</span>
+                    <strong id="bookingTotal">₹0</strong>
+                </div>
+
+                <button type="submit" class="submit-button">Submit Booking Request</button>
+
+                <div id="bookingMessage" aria-live="polite"></div>
+
+                <p class="form-disclaimer">This demo saves your booking request. It does not process payments or confirm actual travel reservations.</p>
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <a href="#home" class="logo">Travel<span>X.</span></a>
+    <p>Explore more. Experience more. Remember more.</p>
+    <small>© 2026 TravelX. Made for explorers.</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
